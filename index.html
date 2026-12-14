@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>西语时态练习</title>
+<meta name="claude:search" content="中文讲解的西班牙语时态练习网站，按西班牙用法编写。先做摸底测试，再分步学习简单过去时和过去未完成时，最后做对比课和短文；每一步看完讲解马上做题，错题隔几天再出现。蓝白瓷砖风格，用圆点和波浪线表示两个时态。Spanish past tense trainer, preterite vs imperfect, conjugation drills.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cpath d='M0 0h56v56H0z' fill='%23173f9c'/%3E%3Cpath d='M28 2 36 20 54 28 36 36 28 54 20 36 2 28 20 20z' fill='%23fff'/%3E%3Ccircle cx='28' cy='28' r='8' fill='%23f7c52b'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#171b2b;--soft:#5a6075;--line:#d5d9e6;--pane:#f1f4fb;--cob:#173f9c;--oncob:#fff;--yel:#f7c52b;--onyel:#1b1a10;--m:#1b49b4;--i:#bb3c0c;--mb:#e3ebff;--ib:#ffe9de;--ok:#17693f;--okb:#e1f5ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#14161f;--ink:#eef0f7;--soft:#a9afc4;--line:#343a50;--pane:#1d2130;--cob:#1b3d8f;--m:#93b4ff;--i:#ff9a6c;--mb:#22305a;--ib:#4a2716;--ok:#7fdba9;--okb:#153a28}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#14161f;--ink:#eef0f7;--soft:#a9afc4;--line:#343a50;--pane:#1d2130;--cob:#1b3d8f;--m:#93b4ff;--i:#ff9a6c;--mb:#22305a;--ib:#4a2716;--ok:#7fdba9;--okb:#153a28}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Alegreya Sans","Avenir Next","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(5vw,16px)}
+.in{max-width:860px;margin-inline:auto}
+h1,h2,h3,p,ul,table{margin:0}
+h1{font-size:clamp(32px,5.4vw,46px);line-height:1.1;font-weight:800}
+h2{font-size:27px;line-height:1.25;font-weight:800}
+h3{font-size:20px;line-height:1.35;font-weight:800}
+small,.s{font-size:15px;color:var(--soft)}
+[lang=es]{font-family:"Alegreya Sans","Avenir Next","Segoe UI",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{min-height:46px;padding:8px 20px;border:2px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;font-weight:700;text-align:center}
+button:hover{border-color:var(--ink)}
+button.go{background:var(--yel);border-color:var(--yel);color:var(--onyel)}
+button.go:hover{border-color:var(--ink)}
+button.txt{border:0;background:none;padding:8px 0;text-decoration:underline;text-underline-offset:4px;font-weight:500}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.st>*+*{margin-top:18px}
+.i{color:var(--i);font-weight:800}.m{color:var(--m);font-weight:800}
+.tile{background-color:var(--cob);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cpath d='M0 0h56v56H0z' fill='%23fff'/%3E%3Cpath d='M28 2 36 20 54 28 36 36 28 54 20 36 2 28 20 20z' fill='%23173f9c'/%3E%3Ccircle cx='28' cy='28' r='7' fill='%23f7c52b'/%3E%3Cpath d='M0 0h14A14 14 0 0 1 0 14zM56 0v14A14 14 0 0 1 42 0zM0 56V42a14 14 0 0 1 14 14zM56 56H42a14 14 0 0 1 14-14z' fill='%23c9480f'/%3E%3C/svg%3E");height:56px;background-position:center}
+header.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px max(5vw,16px);background:var(--cob);color:var(--oncob)}
+header.bar button{border:0;background:none;color:#fff;padding:6px 0;font-weight:700}
+.hero{background:var(--cob);color:var(--oncob)}
+.hero h1+p{margin-top:8px}
+.hero .box{background:var(--bg);color:var(--ink);border-radius:14px;padding:20px clamp(14px,3vw,28px);margin-top:22px}
+.es{font-size:clamp(22px,3.4vw,28px);line-height:1.4;font-weight:500}
+.tl{position:relative;height:150px;margin-top:8px}
+.tl .ax{position:absolute;left:0;right:0;top:75px;height:2px;background:var(--line)}
+.tl .now{position:absolute;right:0;top:82px;font-size:14px;color:var(--soft)}
+.tl .bd{position:absolute;top:57px;height:38px;clip-path:inset(2px 0);background:var(--m);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='38'%3E%3Cpath d='M-24 19Q-12 43 0 19T24 19T48 19T72 19' fill='none' stroke='%23000' stroke-width='7'/%3E%3C/svg%3E") repeat-x left center,linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);-webkit-mask-composite:source-in;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='38'%3E%3Cpath d='M-24 19Q-12 43 0 19T24 19T48 19T72 19' fill='none' stroke='%23000' stroke-width='7'/%3E%3C/svg%3E") repeat-x left center,linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-composite:intersect}
+.tl .sg{position:absolute;top:62px;height:28px;background:var(--i);border-radius:5px}
+.tl .dt{position:absolute;top:61px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:var(--i);border:4px solid var(--bg)}
+.tl b{position:absolute;transform:translateX(-50%);font-size:20px;line-height:1.1;white-space:nowrap}
+.tl b.up{top:30px}.tl b.dn{top:104px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:6px 14px;font-size:16px}
+.seg button[aria-pressed=true],.seg button[aria-current=step]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.les{padding-block:22px;border-top:2px solid var(--line)}
+.les:first-of-type{border-top:0}
+.les ul{list-style:none;padding:0;margin-top:10px;display:grid;gap:8px}
+.les li button{width:100%;display:flex;justify-content:space-between;gap:12px;text-align:left;background:var(--pane);border-color:var(--pane);font-weight:500}
+.les li button:hover{border-color:var(--ink)}
+.les li .dn{color:var(--ok);font-weight:800}
+.les li span:last-child{flex:none}
+.use{display:grid;gap:4px;padding:16px 0;border-top:1px solid var(--line)}
+.use .es{font-size:22px}
+.note{background:var(--pane);border-radius:12px;padding:16px 20px}
+.note p+p,.note h3+p{margin-top:6px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--soft);font-weight:500}
+td[lang=es]{font-size:20px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.prog{height:8px;border-radius:4px;background:var(--pane);overflow:hidden}.prog i{display:block;height:100%;background:var(--yel)}
+.q{min-height:300px}
+.q .es{font-size:clamp(24px,4vw,32px);font-weight:500}
+.chip{display:inline-block;background:var(--pane);border-radius:8px;padding:0 10px;font-weight:800}
+.gap{display:inline-block;min-width:3.6em;border-bottom:3px solid var(--ink);text-align:center;line-height:1.2;font-weight:800}
+.opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.opts button{min-height:64px;line-height:1.3}
+.opts button span{display:block;font-size:22px}
+.opts button.r{border-color:var(--ok);background:var(--okb)}
+.opts button.w{border-style:dashed;border-color:var(--ink);text-decoration:line-through}
+.opts button:disabled{cursor:default;opacity:1}
+form.ans{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}
+form.ans input{height:54px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:0 16px;font-size:24px;width:100%}
+.keys{display:flex;flex-wrap:wrap;gap:8px}.keys button{min-width:46px;padding:4px;font-size:20px}
+.fb{border-radius:12px;padding:18px 20px;background:var(--pane)}
+.fb.good{background:var(--okb)}
+.fb>*+*{margin-top:8px}
+.fb .big{font-size:28px;line-height:1.2;font-weight:500}
+.tag{display:inline-block;border-radius:6px;padding:0 8px;font-weight:700;font-size:16px}
+.tag.i{background:var(--ib)}.tag.m{background:var(--mb)}
+.num{font-size:44px;line-height:1.1;font-weight:800}
+.bars{display:grid;gap:14px}
+.bars div div{height:16px;border-radius:5px;background:var(--pane);overflow:hidden}.bars div div i{display:block;height:100%}
+.bars p{display:flex;justify-content:space-between;gap:12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px}
+.wr{padding:14px 0;border-top:1px solid var(--line)}
+.wr .es{font-size:21px}
+.story{font-size:22px;line-height:2.5}
+.story select{height:44px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);padding:0 6px;font-size:20px;font-weight:700;max-width:100%}
+.story .ok{color:var(--ok);font-weight:800}.story s{color:var(--soft)}
+footer{background:var(--pane)}
+@media(max-width:520px){form.ans{grid-template-columns:1fr}.pair{gap:2px 14px}.es{font-size:21px}.pair .es,.use .es{font-size:20px}.tl b{font-size:17px}td[lang=es]{font-size:18px}}
+</style>
+</head>
+<body>
+<div id="app"><p style="padding:24px;font-size:18px">如果一直停在这行字，说明浏览器太旧，或者开着“兼容模式”。请换 Edge 或 Chrome 打开。</p></div>
+<script>
+{
+// ---------- 变位 ----------
+const PER=['yo','tú','él / ella','nosotros','vosotros','ellos / ellas'];
+const ZH={hablar:'说话',trabajar:'工作',comprar:'买',cenar:'吃晚饭',llamar:'打电话；叫',esperar:'等',cerrar:'关',comer:'吃',beber:'喝',vender:'卖',conocer:'认识',vivir:'住；生活',escribir:'写',abrir:'打开；开（店）',salir:'出去；离开',llegar:'到达',pagar:'付钱',buscar:'找',empezar:'开始',durar:'持续',sonar:'响',ser:'是',ir:'去',hacer:'做；（天气）是',estar:'在；处于',tener:'有',poder:'能',poner:'放；摆',querer:'想要',venir:'来',decir:'说；告诉',traer:'带来',dar:'给',ver:'看见；看',saber:'知道',pedir:'点（菜）；请求',dormir:'睡觉',leer:'读'};
+const END={I:{a:['é','aste','ó','amos','asteis','aron'],e:['í','iste','ió','imos','isteis','ieron']},M:{a:['aba','abas','aba','ábamos','abais','aban'],e:['ía','ías','ía','íamos','íais','ían']}};
+const STRONG={estar:'estuv',tener:'tuv',poder:'pud',poner:'pus',saber:'sup',querer:'quis',venir:'vin',hacer:'hic',decir:'dij',traer:'traj'};
+const FULL={I:{ser:'fui fuiste fue fuimos fuisteis fueron',ir:'fui fuiste fue fuimos fuisteis fueron',dar:'di diste dio dimos disteis dieron',ver:'vi viste vio vimos visteis vieron',pedir:'pedí pediste pidió pedimos pedisteis pidieron',dormir:'dormí dormiste durmió dormimos dormisteis durmieron',leer:'leí leíste leyó leímos leísteis leyeron'},M:{ser:'era eras era éramos erais eran',ir:'iba ibas iba íbamos ibais iban',ver:'veía veías veía veíamos veíais veían'}};
+const PRES={ser:'soy eres es somos sois son',ir:'voy vas va vamos vais van',hacer:'hago haces hace hacemos hacéis hacen',estar:'estoy estás está estamos estáis están',tener:'tengo tienes tiene tenemos tenéis tienen',poder:'puedo puedes puede podemos podéis pueden',poner:'pongo pones pone ponemos ponéis ponen',querer:'quiero quieres quiere queremos queréis quieren',venir:'vengo vienes viene venimos venís vienen',decir:'digo dices dice decimos decís dicen',traer:'traigo traes trae traemos traéis traen',dar:'doy das da damos dais dan',ver:'veo ves ve vemos veis ven',saber:'sé sabes sabe sabemos sabéis saben',pedir:'pido pides pide pedimos pedís piden',dormir:'duermo duermes duerme dormimos dormís duermen',empezar:'empiezo empiezas empieza empezamos empezáis empiezan',conocer:'conozco conoces conoce conocemos conocéis conocen',salir:'salgo sales sale salimos salís salen',cerrar:'cierro cierras cierra cerramos cerráis cierran',sonar:'sueno suenas suena sonamos sonáis suenan'};
+function conj(v,t){
+  const st=v.slice(0,-2),e=v.slice(-2);
+  if(t==='P'){if(PRES[v])return PRES[v].split(' ');return {ar:['o','as','a','amos','áis','an'],er:['o','es','e','emos','éis','en'],ir:['o','es','e','imos','ís','en']}[e].map(x=>st+x)}
+  if(FULL[t][v])return FULL[t][v].split(' ');
+  if(t==='I'&&STRONG[v]){const s=STRONG[v],f=['e','iste','o','imos','isteis',/j$/.test(s)?'eron':'ieron'].map(x=>s+x);if(v==='hacer')f[2]='hizo';return f}
+  const f=END[t][e==='ar'?'a':'e'].map(x=>st+x);
+  if(t==='I'){if(/gar$/.test(v))f[0]=st+'ué';if(/car$/.test(v))f[0]=st.slice(0,-1)+'qué';if(/zar$/.test(v))f[0]=st.slice(0,-1)+'cé'}
+  return f}
+function conjWhy(v,t,p){
+  const e=v.slice(-2),f=conj(v,t);
+  if(t==='M'){
+    if(v==='ser'||v==='ir')return `${v} 是过去未完成时仅有的三个不规则动词之一，整套背：${f.join('、')}。`;
+    if(v==='ver')return 'ver 保留了 e：ve- 加 -ía 这套结尾，所以是 veía。';
+    return `去掉 -${e}，加 -${END.M[e==='ar'?'a':'e'][p]}。`}
+  if(v==='ser'||v==='ir')return 'ser 和 ir 在简单过去时完全同形，靠句子意思区分。';
+  if(STRONG[v]){let s=`词干换成 ${STRONG[v]}-，结尾用共用的那一套，没有重音符号。`;
+    if(v==='hacer'&&p===2)s+='只有这一格把 c 写成 z：hizo。';
+    if(/j$/.test(STRONG[v])&&p===5)s+='词干以 j 结尾，所以是 -eron，不是 -ieron。';return s}
+  if(v==='dar'||v==='ver')return 'dar 和 ver 用 -er 动词的结尾，但是都不写重音。';
+  if(/(gar|car|zar)$/.test(v)&&p===0)return '只有 yo 这一格改拼写，为的是读音不变：'+(/gar$/.test(v)?'g 变 gu':/car$/.test(v)?'c 变 qu':'z 变 c')+'。';
+  if((v==='pedir'||v==='dormir')&&(p===2||p===5))return (v==='pedir'?'e 变 i':'o 变 u')+'，只在第三人称（单数和复数）发生。';
+  if(v==='leer')return p===2||p===5?'i 夹在两个元音中间，写成 y。':'词干是 le-，结尾的 í 都要写重音。';
+  return `去掉 -${e}，加 -${END.I[e==='ar'?'a':'e'][p]}。`}
+
+// ---------- 判断题 { } 里是动词原形 ----------
+const J1=[
+['Ayer yo {comprar} un billete de tren.','昨天我买了一张火车票。',1,'昨天买的，一次买完，事情结束了。'],
+['El sábado pasado {cenar} en casa de Marta.','上周六我们在玛尔塔家吃了晚饭。',1,'发生在一个具体的、已经过去的日子，是一件完整的事。'],
+['De niño, Luis {jugar} al fútbol todos los días.','路易斯小时候天天踢足球。',0,'说的是小时候的习惯，没有说哪一次，也没有说到什么时候为止。'],
+['En 2019 Ana {viajar} a Perú.','2019 年安娜去了一趟秘鲁。',1,'有明确的过去时间，一次性的事。'],
+['La casa {ser} grande y {tener} jardín.','那座房子很大，有个花园。',0,'在描述房子的样子，没有“发生”任何事。'],
+['Anoche {dormir} ocho horas.','昨晚我睡了八个小时。',1,'说清了一共多久，是一个有头有尾的整块。'],
+['Cuando llegué, {llover}.','我到的时候正下着雨。',0,'下雨是当时的背景，没说什么时候停。'],
+['En los años noventa, Carlos {vivir} dos años en Londres.','九十年代，卡洛斯在伦敦住了两年。',1,'时间长不要紧。说了“两年”，就把这段时间框住了。'],
+['Antes no {haber} metro en esta ciudad.','以前这座城市没有地铁。',0,'在交代以前的情形，不是一件发生的事。'],
+['El profesor {abrir} la puerta, {entrar} y {encender} la luz.','老师打开门，走进来，开了灯。',1,'动作一个接一个，每个都做完了才轮到下一个。'],
+['Anoche el concierto {terminar} a las once.','昨晚音乐会十一点结束。',1,'“结束”发生在一个具体的时刻。'],
+['Mi abuela {ser} muy alta y {llevar} gafas.','我奶奶当年个子很高，戴眼镜。',0,'描述一个人的样子，没有发生什么事。']];
+const J2=[
+['De pequeña, Elena {ir} al colegio a pie.','埃莱娜小时候走路上学。',1,'小时候的习惯，反复发生。'],
+['Ayer Pablo {perder} las llaves.','昨天巴勃罗把钥匙丢了。',0,'昨天发生的一件事，丢了就是丢了。'],
+['El hotel {ser} antiguo, pero {estar} muy limpio.','那家酒店很旧，但是很干净。',1,'在描述酒店当时的样子。'],
+['{Ser} las ocho de la mañana y {hacer} frío.','当时是早上八点，天很冷。',1,'过去的钟点和天气都是背景。'],
+['Los niños {dormir} cuando sonó el teléfono.','电话响的时候，孩子们正在睡觉。',1,'电话响起时，睡觉这件事正在进行。'],
+['La reunión {durar} tres horas.','会开了三个小时。',0,'说了一共三个小时，时间被框住了。'],
+['Antes {vivir} en el centro.','以前我们住在市中心。',1,'说以前的情形，没有交代到什么时候为止。'],
+['Mi abuelo {tener} el pelo blanco.','我爷爷当年头发是白的。',1,'描述人的样子。'],
+['El lunes pasado {empezar} el curso.','上周一开课了。',0,'“开始”发生在具体的一天，是一个点。'],
+['Cuando éramos niños, cada verano {visitar} a los abuelos.','小时候，我们每年夏天都去看爷爷奶奶。',1,'每年夏天都去，是那个时期的习惯。'],
+['Anoche Marta {romper} un vaso.','昨晚玛尔塔打碎了一个杯子。',0,'昨晚的一次性事件。'],
+['Cuando Elena se casó, {tener} veintiocho años.','埃莱娜结婚的时候二十八岁。',1,'过去的年龄是当时的状态，用过去未完成时。']];
+
+// ---------- 句子填空（时态已定） _ 是空 ----------
+const F1=[
+['Ayer yo _ un billete de tren.','comprar',0,'昨天我买了一张火车票。'],
+['Anoche mis amigos _ en un restaurante peruano.','cenar',5,'昨晚我的朋友们在一家秘鲁餐厅吃了饭。'],
+['La semana pasada tú no _ a clase.','venir',1,'上周你没来上课。'],
+['En 2020 nosotros _ una tienda en Valencia.','abrir',3,'2020 年我们在巴伦西亚开了一家店。'],
+['¿Vosotros _ al cine el domingo pasado?','ir',4,'上周日你们去看电影了吗？'],
+['El lunes pasado el tren _ con una hora de retraso.','llegar',2,'上周一火车晚点了一个小时才到。'],
+['Ayer yo _ tarde al trabajo.','llegar',0,'昨天我上班迟到了。'],
+['Marta _ tres años en Berlín y luego volvió a Madrid.','vivir',2,'玛尔塔在柏林住了三年，然后回了马德里。'],
+['El año pasado yo _ un curso de español.','hacer',0,'去年我上了一个西语班。'],
+['Anoche ellos no _ nada.','dormir',5,'昨晚他们一点没睡。'],
+['Ayer el camarero nos _ la cuenta muy rápido.','traer',2,'昨天服务员很快就把账单拿来了。'],
+['¿Qué te _ el médico ayer?','decir',2,'昨天医生跟你说了什么？'],
+['El sábado pasado nosotros _ en la playa todo el día.','estar',3,'上周六我们在海边待了一整天。'],
+['Ayer Ana _ un café con leche.','pedir',2,'昨天安娜点了一杯拿铁。'],
+['Los Juegos Olímpicos de 1992 _ en Barcelona.','ser',5,'1992 年奥运会是在巴塞罗那举行的。'],
+['Ayer vosotros _ muy tarde.','comer',4,'昨天你们很晚才吃午饭。']];
+const F2=[
+['De pequeño, Pablo _ en un pueblo.','vivir',2,'巴勃罗小时候住在一个村子里。'],
+['Antes nosotros _ los sábados.','trabajar',3,'以前我们星期六上班。'],
+['Cuando mi madre _ niña, no había internet.','ser',2,'我妈妈小的时候还没有互联网。'],
+['De niños, mis primos _ a la playa todos los veranos.','ir',5,'我的表兄弟们小时候每年夏天都去海边。'],
+['Mientras tú _, yo preparaba el desayuno.','dormir',1,'你睡觉的时候，我在做早饭。'],
+['La habitación del hotel _ una ventana muy pequeña y no nos gustó.','tener',2,'酒店房间的窗户很小，我们不喜欢。'],
+['No salimos porque _ mucho frío.','hacer',2,'我们没出门，因为天很冷。'],
+['_ las diez cuando llegamos al hotel.','ser',5,'我们到酒店时是十点。'],
+['¿Vosotros _ español en casa cuando erais pequeños?','hablar',4,'你们小时候在家说西班牙语吗？'],
+['Antes yo _ la tele todas las noches.','ver',0,'以前我每天晚上都看电视。'],
+['En aquella época yo no _ a nadie en la ciudad.','conocer',0,'那时候我在这座城市谁也不认识。'],
+['Cuando éramos pequeños, mi abuela _ pan todos los domingos.','hacer',2,'我们小时候，奶奶每个星期天都做面包。'],
+['No contestaron al teléfono porque _ de vacaciones.','estar',5,'他们没接电话，因为在度假。'],
+['Antes tú _ mucho café, ¿no?','beber',1,'你以前咖啡喝得很多，对吧？'],
+['De jóvenes, vosotros _ en bici al trabajo.','ir',4,'你们年轻的时候骑车上班。'],
+['Mientras nosotros _, la tele estaba encendida.','comer',3,'我们吃饭的时候，电视一直开着。']];
+
+// ---------- 选时态 ----------
+const C1=[
+['Mientras nosotros _ el tren, Ana compró dos cafés.','esperar',3,'M','我们等火车的时候，安娜买了两杯咖啡。','等车是正在进行的背景，买咖啡才是发生的事。mientras 后面接背景。'],
+['Estábamos en la playa y, de repente, _ a llover.','empezar',2,'I','我们正在海边，突然下起雨来了。','de repente（突然）引出一件新发生的事，故事往前走了一步。'],
+['Ayer mi jefe me _ tres veces.','llamar',2,'I','昨天老板给我打了三次电话。','次数数得清，又是昨天的事，已经结束。'],
+['Antes mi jefe me _ todos los días.','llamar',2,'M','以前老板天天给我打电话。','以前的习惯，没说到哪天为止。'],
+['Carlos _ en Londres de 2010 a 2015.','vivir',2,'I','卡洛斯 2010 到 2015 年住在伦敦。','起点和终点都给了，是封闭的一段。'],
+['Cuando conocí a Carlos, él _ en Londres.','vivir',2,'M','我认识卡洛斯的时候，他住在伦敦。','“认识”是事件，“住在伦敦”是当时的情形。'],
+['De pequeño, Luis _ miedo a los perros.','tener',2,'M','路易斯小时候怕狗。','小时候一直有的状态，不是某一次。'],
+['La reunión de ayer _ tres horas.','durar',2,'I','昨天的会开了三个小时。','总长度说清了，用简单过去时。'],
+['_ las once de la noche cuando terminó la cena.','ser',5,'M','晚饭结束时是晚上十一点。','过去的钟点是背景。'],
+['Ayer yo _ en la oficina hasta las nueve.','estar',0,'I','昨天我在办公室待到九点。','hasta las nueve 给出了终点，时间被框住。'],
+['Ayer, cuando me llamaste, yo _ en la ducha.','estar',0,'M','昨天你打电话来的时候，我在洗澡。','同样有 ayer，但“在洗澡”是电话打来时正在进行的状态。'],
+['El hotel _ cerca del mar y tenía piscina.','estar',2,'M','那家酒店离海很近，还有泳池。','描述酒店，没有发生什么事。'],
+['Entré, _ la puerta y encendí la luz.','cerrar',0,'I','我进来，关上门，开了灯。','一连串动作，一个做完接下一个。'],
+['Cuando éramos pequeños, mis padres nos _ un cuento cada noche.','leer',5,'M','我们小时候，爸妈每晚给我们念一个故事。','那个时期每晚都这样，是习惯。'],
+['Anoche mi padre nos _ un cuento y nos fuimos a dormir.','leer',2,'I','昨晚爸爸给我们念了个故事，然后我们就去睡了。','昨晚的一次，念完了才去睡。'],
+['Pablo no fue a la fiesta porque _ enfermo.','estar',2,'M','巴勃罗没去派对，因为他病着。','“病着”是没去的原因，是当时的状态。'],
+['El año pasado nosotros _ a Portugal dos veces.','ir',3,'I','去年我们去了两次葡萄牙。','去年、两次，都数得清。'],
+['Antes nosotros _ a Portugal cada verano.','ir',3,'M','以前我们每年夏天都去葡萄牙。','以前的习惯。'],
+['Ayer Ana _ de casa a las ocho en punto y cogió el autobús.','salir',2,'I','昨天安娜八点整出门，上了公交车。','昨天的两个动作，先后发生。'],
+['En aquella época, Ana _ de casa a las ocho todos los días.','salir',2,'M','那时候安娜每天八点出门。','那个时期的日常。'],
+['De joven, Marta _ ser médica.','querer',2,'M','玛尔塔年轻时想当医生。','年轻时一直有的想法，是状态。'],
+['Ayer por fin yo _ al novio de Ana.','conocer',0,'I','昨天我终于认识了安娜的男朋友。','第一次见面，是一件发生的事。'],
+['Yo no _ a nadie cuando llegué a esta ciudad.','conocer',0,'M','我刚到这座城市的时候谁也不认识。','“不认识人”是刚到时的状态。'],
+['Durante la cena, Luis nos _ la noticia y todos aplaudimos.','dar',2,'I','吃晚饭时，路易斯告诉了我们这个消息，大家都鼓掌。','说出消息，大家接着鼓掌，故事在往前走。'],
+['Mi primer coche _ rojo y hacía mucho ruido.','ser',2,'M','我的第一辆车是红色的，噪音很大。','描述车的样子。'],
+['Como _ frío, cerramos la ventana.','hacer',2,'M','因为天冷，我们关上了窗户。','天气是背景和原因，关窗才是事件。']];
+
+// ---------- 先判断再写 ----------
+const C2=[
+['Ayer tú _ a la oficina a las nueve y media.','llegar',1,'I','昨天你九点半到的办公室。','昨天，一个具体的时刻。'],
+['Cuando mis padres _ jóvenes, no había móviles.','ser',5,'M','我父母年轻的时候还没有手机。','“年轻”是那个时期的状态。'],
+['Anoche nosotros _ una película y nos acostamos tarde.','ver',3,'I','昨晚我们看了部电影，睡得很晚。','昨晚的两件事，先后发生。'],
+['De niña, Sofía _ dibujos animados todas las mañanas.','ver',2,'M','索菲亚小时候每天早上看动画片。','小时候的习惯。'],
+['Ellos _ el autobús cuando empezó a llover.','esperar',5,'M','他们正等公交车，下起雨来了。','等车在进行中，下雨是突然发生的事。'],
+['El martes pasado yo _ una entrevista de trabajo y salió muy bien.','tener',0,'I','上周二我有一场工作面试，很顺利。','上周二的一件事，已经有了结果。'],
+['La tienda _ pequeña, pero tenía de todo.','ser',2,'M','那家店很小，但是什么都有。','描述店的样子。'],
+['El camarero nos _ la carta y pedimos dos menús.','traer',2,'I','服务员拿来菜单，我们点了两份套餐。','拿菜单、点菜，动作一个接一个。'],
+['Antes vosotros _ fuera todos los viernes.','comer',4,'M','以前你们每个星期五都在外面吃。','以前的习惯。'],
+['En 2018 ellos _ su primera tienda.','abrir',5,'I','2018 年他们开了第一家店。','有具体年份的一次性事件。'],
+['Yo no _ la respuesta, así que no dije nada.','saber',0,'M','我不知道答案，所以什么也没说。','“不知道”是当时的状态，“没说”是结果。'],
+['Ayer yo _ las llaves por toda la casa y al final las encontré.','buscar',0,'I','昨天我满屋子找钥匙，最后找到了。','找了一通，最后找到，整件事有头有尾。'],
+['Cuando entramos en el restaurante, todos _ muy alto.','hablar',5,'M','我们走进餐厅时，大家都在大声说话。','进去的那一刻，说话正在进行。'],
+['El verano pasado mis tíos _ dos semanas en Galicia.','estar',5,'I','去年夏天我叔叔婶婶在加利西亚待了两周。','“两周”把时间框住了。'],
+['Mi abuelo _ en una fábrica durante treinta años.','trabajar',2,'I','我爷爷在一家工厂干了三十年。','三十年虽长，但总长度说清了，是封闭的一段。'],
+['Cuando mi abuelo _ en la fábrica, siempre comía allí.','trabajar',2,'M','我爷爷在工厂上班那会儿，总在那里吃饭。','这里的工厂工作是背景，没说一共多久。'],
+['De repente, la luz se _ y nos quedamos a oscuras.','ir',2,'I','突然停电了，我们陷入一片漆黑。','de repente 引出突然发生的事。irse la luz 就是停电。'],
+['La semana pasada vosotros _ a clase todos los días.','ir',4,'I','上周你们每天都去上课了。','有 todos los días，但“上周”已经把时间框住，不是长期习惯。']];
+
+// ---------- 短文 ----------
+const S=[
+{t:'En Sevilla',x:'El verano pasado Marta {0} a Sevilla por primera vez. Cuando {1} a la estación, {2} las cuatro de la tarde y {3} muchísimo calor. El hotel {4} en una calle tranquila y {5} un patio con flores. Marta {6} la maleta en la habitación y {7} a pasear. Mientras {8} un bar para tomar algo fresco, {9} una voz: era Luis, un antiguo compañero del colegio. Los dos {10} juntos y {11} hasta las doce. De pequeños, Luis y Marta {12} en la misma calle todas las tardes.',
+zh:'去年夏天，玛尔塔第一次去塞维利亚。她到车站时是下午四点，天热极了。酒店在一条安静的街上，有个种满花的院子。玛尔塔把行李放在房间，出去散步。正在找酒吧想喝点凉的，她听到一个声音：是路易斯，以前的同学。两人一起吃了晚饭，一直聊到十二点。小时候，路易斯和玛尔塔每天下午都在同一条街上玩。',
+b:[['fue','iba','I','去年夏天的一次旅行，完整的一件事。'],['llegó','llegaba','I','到站是一个点，故事开始。'],['eran','fueron','M','钟点是背景。'],['hacía','hizo','M','天气是背景。'],['estaba','estuvo','M','描述酒店的位置。'],['tenía','tuvo','M','描述酒店有什么。'],['dejó','dejaba','I','放下行李，故事往前走。'],['salió','salía','I','接着出门，又一个动作。'],['buscaba','buscó','M','mientras 后面是正在进行的背景。'],['oyó','oía','I','突然听到声音，新的事件。'],['cenaron','cenaban','I','当晚的一件事。'],['hablaron','hablaban','I','hasta las doce 给出了终点。'],['jugaban','jugaron','M','小时候每天下午，是习惯。']]},
+{t:'Sin llaves',x:'Anoche Pablo {0} a casa a las once. La calle {1} vacía y no {2} luz en el portal. Pablo {3} las llaves en la mochila, pero no las encontró. Entonces {4} por teléfono a su vecina Carmen. Carmen ya {5}, pero {6} enseguida y le {7} la puerta. Cuando {8} con sus padres, Pablo no {9} llaves: su madre siempre {10} en casa.',
+zh:'昨晚巴勃罗十一点回到家。街上空无一人，楼门口没有灯。巴勃罗在背包里找钥匙，但没找到。于是他给邻居卡门打了电话。卡门已经在睡觉了，但马上起来给他开了门。以前和父母住的时候，巴勃罗不需要钥匙：妈妈总是在家。',
+b:[['volvió','volvía','I','昨晚十一点，一次性的事。'],['estaba','estuvo','M','描述当时街上的样子。'],['había','hubo','M','“没有灯”是当时的情形。'],['buscó','buscaba','I','找了，没找到，事情有结果。'],['llamó','llamaba','I','entonces（于是）推进故事。'],['dormía','durmió','M','接到电话时正在睡。'],['se levantó','se levantaba','I','马上起床，新动作。'],['abrió','abría','I','接着开门。'],['vivía','vivió','M','和父母同住的那个时期，是背景。'],['necesitaba','necesitó','M','那个时期的常态。'],['estaba','estuvo','M','那个时期妈妈总在家，是常态。']]}];
+
+// ---------- 摸底测试 A / B ----------
+const TEST=[
+{u:[
+['Ayer Elena _ un libro.','comprar',2,'I','昨天埃莱娜买了一本书。','昨天的一次性事件。'],
+['De pequeños, nosotros _ en casa de los abuelos todos los domingos.','comer',3,'M','小时候我们每个星期天都在爷爷奶奶家吃饭。','小时候的习惯。'],
+['Cuando llegué a casa, mi hermano _ en el sofá.','dormir',2,'M','我到家时，我弟弟正在沙发上睡觉。','我到家那一刻，睡觉正在进行。'],
+['Laura _ cinco años en ese banco y luego cambió de trabajo.','trabajar',2,'I','劳拉在那家银行干了五年，后来换了工作。','“五年”把时间框住了。'],
+['El pueblo _ pequeño y tenía una sola plaza.','ser',2,'M','那个村子很小，只有一个广场。','描述村子的样子。'],
+['Yo _ la ventana, respiré hondo y me senté.','abrir',0,'I','我打开窗，深吸一口气，坐了下来。','一连串动作。'],
+['_ las tres cuando terminó la clase.','ser',5,'M','下课时是三点。','钟点是背景。'],
+['La semana pasada Diego _ dos veces al banco.','llamar',2,'I','上周迭戈给银行打了两次电话。','次数数得清。']],
+f:[['hablar','I',0],['vivir','M',0],['comer','I',2],['hablar','M',3],['ir','I',3],['ser','M',5],['hacer','I',2],['ir','M',4]]},
+{u:[
+['El mes pasado Sara _ su coche.','vender',2,'I','上个月萨拉把车卖了。','上个月的一次性事件。'],
+['Antes mis padres _ a pasear todas las tardes.','salir',5,'M','以前我爸妈每天下午都出去散步。','以前的习惯。'],
+['Yo _ un correo cuando se apagó el ordenador.','escribir',0,'M','我正在写邮件，电脑突然关了。','电脑关掉那一刻，写邮件正在进行。'],
+['Nosotros _ dos horas y al final nos fuimos.','esperar',3,'I','我们等了两个小时，最后走了。','“两个小时”把时间框住了。'],
+['Su primera casa _ tres habitaciones y un balcón.','tener',2,'M','他的第一个家有三个房间和一个阳台。','描述房子。'],
+['El señor _ la cuenta, se levantó y se fue.','pagar',2,'I','那位先生付了账，站起来走了。','一连串动作。'],
+['Cuando salimos del museo, ya _ de noche.','ser',2,'M','我们走出博物馆时，天已经黑了。','“天黑”是出来时的背景。'],
+['Anoche los vecinos _ a la policía tres veces.','llamar',5,'I','昨晚邻居报了三次警。','次数数得清。']],
+f:[['trabajar','I',1],['ser','M',1],['vivir','I',5],['comprar','M',4],['ser','I',0],['comer','M',3],['tener','I',2],['ir','M',0]]}];
+
+// ---------- 变位练习的出题范围 ----------
+const ALL=[0,1,2,3,4,5];
+const V1=['hablar','trabajar','comprar','cenar','llamar','esperar','comer','beber','vender','conocer','vivir','escribir','abrir','salir'].map(v=>[v,ALL]);
+const V2=['ser','ir','estar','tener','poder','poner','saber','querer','venir','hacer','decir','traer'].map(v=>[v,ALL]);
+const V3=[['dar',ALL],['ver',ALL],['llegar',[0,2]],['pagar',[0,1]],['buscar',[0,2]],['empezar',[0,5]],['pedir',[0,2,5]],['dormir',[1,2,5]],['leer',ALL]];
+const V4=['ser','ir','ver','hablar','trabajar','esperar','estar','comer','vivir','tener','hacer','poder','querer','decir','dormir'].map(v=>[v,ALL]);
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const TN={I:'简单过去时',M:'过去未完成时',P:'现在时'},cl=t=>t==='I'?'i':'m',other=t=>t==='I'?'M':'I';
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+// 句子标记：[i:..] 简单过去时，[m:..] 过去未完成时
+const mk=s=>s.replace(/\[([im]):([^\]]+)\]/g,'<b class="$1">$2</b>');
+
+// ---------- 题目登记 ----------
+const BANK={};
+const add=(k,a,f)=>a.map((x,n)=>{const o={id:k+'-'+(n+1),...f(x)};BANK[o.id]=o;return o.id});
+const POOL={
+ j1:add('j1',J1,x=>({m:'j',t:'I',es:x[0],zh:x[1],a:x[2],why:x[3]})),
+ j2:add('j2',J2,x=>({m:'j',t:'M',es:x[0],zh:x[1],a:x[2],why:x[3]})),
+ f1:add('f1',F1,x=>({m:'f',t:'I',es:x[0],v:x[1],p:x[2],zh:x[3]})),
+ f2:add('f2',F2,x=>({m:'f',t:'M',es:x[0],v:x[1],p:x[2],zh:x[3]})),
+ c1:add('c1',C1,x=>({m:'p',es:x[0],v:x[1],p:x[2],t:x[3],zh:x[4],why:x[5]})),
+ c2:add('c2',C2,x=>({m:'w',es:x[0],v:x[1],p:x[2],t:x[3],zh:x[4],why:x[5]}))};
+const item=id=>{if(BANK[id])return BANK[id];const [k,t,v,p]=id.split('-');return k==='v'&&ZH[v]&&END[t]&&PER[p]?{id,m:'c',t,v,p:+p}:null};
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function pickConj(t,vs,n){ // 先让每个动词、每个人称都轮到，再补齐
+  const out=[],pc=[0,0,0,0,0,0];let round=[];
+  while(out.length<n){if(!round.length)round=mix(vs);const [v,ps]=round.pop();
+    const c=mix(ps).filter(p=>!out.includes(`v-${t}-${v}-${p}`)).sort((a,b)=>pc[a]-pc[b])[0];
+    if(c==null)continue;pc[c]++;out.push(`v-${t}-${v}-${c}`)}
+  return mix(out)}
+
+// ---------- 时间线 ----------
+const SC={
+ phone:['电话响了','Yo [m:hablaba] con un cliente y, de repente, [i:sonó] el teléfono.','我正和客户说话，突然电话响了。','说话是背景，没说什么时候开始、什么时候停。电话响是背景里发生的一件事。',{b:[8,80,'hablaba'],d:[[46,'sonó']]}],
+ chain:['三个动作','[i:Entró], [i:saludó] y [i:se sentó].','他进来，打了招呼，坐下。','一个做完接下一个，每个都是一个点。',{d:[[18,'entró'],[43,'saludó'],[69,'se sentó']]}],
+ one:['做完的事','Ayer [i:compré] pan.','昨天我买了面包。','发生了，完了。',{d:[[60,'compré']]}],
+ span:['说清多久','[i:Trabajé] allí tres años.','我在那儿工作过三年。','三年也是一个封闭的整块，有头有尾，所以同样用简单过去时。',{s:[22,62,'trabajé']}],
+ habit:['以前的习惯','De pequeña, Ana [m:comía] en casa de su abuela.','安娜小时候在奶奶家吃饭。','反复发生，没说到哪天为止。',{b:[6,74,'comía']}],
+ desc:['当时的样子','La casa [m:era] vieja y [m:hacía] frío.','房子很旧，天很冷。','描述人、物、天气、钟点、年龄，没有发生任何事。',{b:[6,80,'era, hacía']}],
+ prog:['正在进行','Yo [m:dormía] cuando [i:llegaste].','你到的时候我在睡觉。','你到的那一刻，睡觉还在继续。',{b:[8,80,'dormía'],d:[[50,'llegaste']]}]};
+function scene(keys,cur){const [,es,zh,why,g]=SC[cur];
+  return `<div class=scene data-k="${keys}">${keys.length>1?`<div class=seg>${keys.map(k=>`<button data-sc=${k} aria-pressed=${k===cur}>${SC[k][0]}</button>`).join('')}</div>`:''}
+  <p class=es lang=es${keys.length>1?' style="margin-top:14px"':''}>${mk(es)}</p><p class=s>${zh}</p>
+  <div class=tl aria-hidden=true><i class=ax></i><span class=now>现在</span>${g.b?`<i class=bd style="left:${g.b[0]}%;width:${g.b[1]-g.b[0]}%"></i><b class="m dn" lang=es style="left:${(g.b[0]+g.b[1])/2}%">${g.b[2]}</b>`:''}${g.s?`<i class=sg style="left:${g.s[0]}%;width:${g.s[1]-g.s[0]}%"></i><b class="i up" lang=es style="left:${(g.s[0]+g.s[1])/2}%">${g.s[2]}</b>`:''}${(g.d||[]).map(d=>`<i class=dt style="left:${d[0]}%"></i><b class="i up" lang=es style="left:${d[0]}%">${d[1]}</b>`).join('')}</div><p>${why}</p></div>`}
+
+// ---------- 讲解 ----------
+const use=(t,d,es,zh)=>`<div class=use><h3>${t}</h3><p>${d}</p><p class=es lang=es>${mk(es)}</p><p class=s>${zh}</p></div>`;
+const hl=(v,t,p)=>{const f=conj(v,t)[p],s=v.slice(0,-2);let i=0;while(i<s.length&&f[i]===s[i])i++;return f.slice(0,i)+`<b class=${cl(t)}>${f.slice(i)}</b>`};
+const tab=(t,vs)=>`<table><thead><tr><th>人称</th>${vs.map(v=>`<th><span lang=es>${v}</span> ${ZH[v].split('；')[0]}</th>`).join('')}</tr></thead><tbody>${PER.map((p,i)=>`<tr><th lang=es>${p}</th>${vs.map(v=>`<td lang=es>${hl(v,t,i)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const pair=(a,az,b,bz)=>`<div class=pair><p class=es lang=es>${mk(a)}</p><p class=es lang=es>${mk(b)}</p><p class=s>${az}</p><p class=s>${bz}</p></div>`;
+const LEARN={
+'indefinido-1':()=>`<h2>过去发生了一件事，完了，就用它</h2>${scene(['one','chain','span'],'one')}
+<p>常见提示词：<span lang=es>ayer, anoche, la semana pasada, el año pasado, en 2019, de repente</span>。说清“多久”或“几次”的句子也用它。</p>
+<div class=note><h3>西班牙用法</h3><p>时间还没过完的，比如 <span lang=es>hoy, esta semana, este año</span>，西班牙一般用现在完成时（<span lang=es>he comprado</span>）。那是以后的课，这一版的题里不会出现。</p></div>`,
+'indefinido-2':()=>`<h2>规则动词只有两套结尾</h2><p>去掉 -ar、-er、-ir，换上结尾。-er 和 -ir 的结尾完全一样。</p>${tab('I',['hablar','comer','vivir'])}
+<div class=note><h3>两个容易错的地方</h3><p><b>重音不能省。</b><span lang=es>hablo</span> 是“我说”（现在时），<span lang=es>habló</span> 是“他说了”。</p><p><b>nosotros 有时和现在时同形。</b><span lang=es>hablamos</span> 和 <span lang=es>vivimos</span> 两种时态写法一样，靠句子里的时间区分。-er 动词不同：现在时 <span lang=es>comemos</span>，过去 <span lang=es>comimos</span>。</p></div>
+<p class=s>usted 用 él 那一格，ustedes 用 ellos 那一格。</p>`,
+'indefinido-3':()=>`<h2>最常用的不规则动词，换词干，共用一套结尾</h2><p>结尾都是 ${['-e','-iste','-o','-imos','-isteis','-ieron'].map(x=>`<b class=i lang=es style="white-space:nowrap">${x}</b>`).join('、')}，而且都没有重音符号。记住词干就够了。</p>
+<table><thead><tr><th>动词</th><th>词干</th><th>yo</th><th>él / ella</th></tr></thead><tbody>${Object.keys(STRONG).map(v=>`<tr><td><span lang=es>${v}</span> <small>${ZH[v].split('；')[0]}</small></td><td lang=es><b class=i>${STRONG[v]}-</b></td><td lang=es>${conj(v,'I')[0]}</td><td lang=es>${conj(v,'I')[2]}</td></tr>`).join('')}</tbody></table>
+<div class=note><h3>两处例外</h3><p>hacer 的 él 写成 <b lang=es>hizo</b>，c 变 z。</p><p>decir 和 traer 的 ellos 少一个 i：<b lang=es>dijeron, trajeron</b>。</p></div>
+<h3>ser 和 ir 完全同形，单独背</h3><p class=es lang=es>${conj('ser','I').join(', ')}</p><p><span lang=es>Fue médico.</span> 他当过医生（ser）。<span lang=es>Fue al médico.</span> 他去看了医生（ir）。</p>`,
+'indefinido-4':()=>`<h2>剩下的三种小变化</h2>
+${use('dar 和 ver：没有重音','用 -er 动词的结尾，但是一个重音符号都不写。',conj('dar','I').join(', ')+'<br>'+conj('ver','I').join(', '),'给；看见')}
+${use('-gar、-car、-zar：只有 yo 改拼写','为了让读音不变，其他人称照常。','llegar → [i:llegué]　pagar → [i:pagué]<br>buscar → [i:busqué]　empezar → [i:empecé]','到达；付钱；找；开始')}
+${use('pedir、dormir、leer：第三人称变','只在 él 和 ellos 这两格变，其他人称用规则结尾。leer 的其他人称要写重音：leíste, leímos, leísteis。','pedir → [i:pidió, pidieron]<br>dormir → [i:durmió, durmieron]<br>leer → [i:leyó, leyeron]','点菜；睡觉；读')}`,
+'indefinido-5':()=>`<h2>放进句子：先找主语，再想结尾，最后查重音</h2>
+<p class=es lang=es>Anoche mis amigos <span class=gap>?</span> (cenar) en casa.</p>
+${use('找主语','“我的朋友们”是复数，用 ellos 那一格。','mis amigos = ellos','')}
+${use('想结尾','cenar 是规则的 -ar 动词，ellos 的结尾是 -aron。','cen- + [i:aron]','')}
+${use('查重音','规则动词只有 yo 和 él 带重音，这一格不带。','[i:cenaron]','')}
+<p>这一组题全部用简单过去时，你只需要管变位。</p>`,
+'imperfecto-1':()=>`<h2>交代过去的情形，不说什么时候结束，就用它</h2>${scene(['habit','desc','prog'],'habit')}
+<p>常见提示词：<span lang=es>antes, de pequeño, siempre, todos los días, mientras, en aquella época</span>。</p>
+<div class=note><h3>名字就是提示</h3><p>“未完成”的意思是说话人没交代它完成。事情后来当然结束了，只是这句话不关心。</p></div>`,
+'imperfecto-2':()=>`<h2>它的变位简单，只有三个不规则动词</h2>${tab('M',['hablar','comer','vivir'])}
+<div class=note><h3>三个规律</h3><p>-ar 动词只有 <b lang=es>hablábamos</b> 这一格带重音。-er 和 -ir 动词每一格的 <b lang=es>í</b> 都带重音。</p><p>yo 和 él 同形：<span lang=es>yo hablaba, él hablaba</span>。容易误会时要把主语说出来。</p><p>简单过去时里不规则的 tener、hacer、estar，在这里都是规则的：<span lang=es>tenía, hacía, estaba</span>。</p></div>
+<h3>全部的不规则动词就这三个</h3>${tab('M',['ser','ir','ver'])}`,
+'imperfecto-3':()=>`<h2>放进句子：同样三步，多留意 yo 和 él 同形</h2>
+<p class=es lang=es>Antes nosotros <span class=gap>?</span> (trabajar) los sábados.</p>
+${use('找主语','主语是 nosotros。','nosotros','')}
+${use('想结尾','-ar 动词，nosotros 的结尾是 -ábamos。','trabaj- + [m:ábamos]','')}
+${use('查重音','-ar 动词只有 nosotros 带重音，正好是这一格。','[m:trabajábamos]','')}
+<p>这一组题全部用过去未完成时，你只需要管变位。</p>`,
+'contraste-1':()=>`<h2>只问一个问题：这句话在推进故事，还是在交代情形？</h2>
+<p><span class="tag i">推进故事</span> 发生了什么、接着又发生了什么，用简单过去时。<br><span class="tag m">交代情形</span> 当时什么样、正在做什么、以前常做什么，用过去未完成时。</p>
+${scene(['phone','chain','desc','span'],'phone')}
+<h3>同一个动词，换个语境就换时态</h3>
+${pair('El sábado [i:trabajé] ocho horas.','星期六我工作了八小时。','Antes [m:trabajaba] los sábados.','以前我星期六上班。')}
+${pair('Ayer [i:comí] en casa de mi hermana.','昨天我在姐姐家吃的饭。','De pequeño, Juan [m:comía] en casa de su tía.','胡安小时候在姑姑家吃饭。')}
+${pair('Anoche [i:dormí] seis horas.','昨晚我睡了六个小时。','Yo [m:dormía] cuando llegaste.','你到的时候我在睡觉。')}`,
+'contraste-2':()=>`<h2>先定时态，再写变位。小心四个陷阱</h2>
+<div class=use><h3>中文的“了”靠不住</h3><p>两句中文都有“了”，西语时态却不同。</p>${pair('Ayer [i:conocí] a Ana.','昨天我认识了安娜。','Yo ya [m:conocía] a Ana.','我当时早就认识安娜了。')}</div>
+<div class=use><h3>时间长，不等于“未完成”</h3><p>说了总共多久，就是封闭的一段，用简单过去时。</p>${pair('[i:Vivió] allí treinta años.','他在那儿住了三十年。','En aquella época [m:vivía] allí.','那时候他住在那儿。')}</div>
+<div class=use><h3>提示词只是线索</h3><p>“每天”常跟习惯连用，但“上周”把时间框住了，就成了完成的事。</p>${pair('La semana pasada [i:fui] a la playa todos los días.','上周我每天都去海边。','De niño, Juan [m:iba] a la playa todos los días.','胡安小时候每天去海边。')}</div>
+<div class=use><h3>有的动词换了时态，意思也变</h3><p>变化发生的那一刻用简单过去时，持续的状态用过去未完成时。</p>${pair('Ayer [i:supe] la verdad.','昨天我得知了真相。','Yo ya [m:sabía] la verdad.','我当时早就知道真相。')}</div>`,
+'contraste-3':()=>`<h2>放进一篇短文里</h2><p>先把整段读一遍，弄清哪些是背景，哪些是接连发生的事，再一个个选。</p>
+<div class=note><h3>一个好用的检查方法</h3><p>把所有简单过去时的动词单独连起来读，应该正好是故事的骨架：去了、到了、放下行李、出门、听到声音……过去未完成时的句子抽掉以后，故事还在，只是少了画面。</p></div>`};
+
+const LES=[
+{id:'indefinido',t:'简单过去时',es:'pretérito indefinido',c:'i',s:[['什么时候用',()=>mix(POOL.j1).slice(0,10)],['规则变位',()=>pickConj('I',V1,12)],['不规则变位（一）',()=>pickConj('I',V2,14)],['不规则变位（二）',()=>pickConj('I',V3,12)],['放进句子',()=>mix(POOL.f1).slice(0,10)]]},
+{id:'imperfecto',t:'过去未完成时',es:'pretérito imperfecto',c:'m',s:[['什么时候用',()=>mix(POOL.j2).slice(0,10)],['变位',()=>pickConj('M',V4,14)],['放进句子',()=>mix(POOL.f2).slice(0,10)]]},
+{id:'contraste',t:'两个时态对比',es:'indefinido / imperfecto',c:'',s:[['推进还是交代',()=>mix(POOL.c1).slice(0,12)],['先判断再写',()=>mix(POOL.c2).slice(0,10)],['短文',null]]}];
+const STEPS=LES.flatMap(l=>l.s.map((s,n)=>({id:l.id+'-'+(n+1),l,n,t:s[0],make:s[1]})));
+const step=id=>STEPS.find(s=>s.id===id);
+
+// ---------- 进度 ----------
+const KEY='es-tiempos-v1',blank=()=>({v:1,steps:{},tests:[],srs:{},log:[]});
+let D=blank();try{D=merge(blank(),JSON.parse(localStorage.getItem(KEY))||{})}catch{}
+function merge(a,b){const o=blank();
+  for(const k of new Set([...Object.keys(a.steps||{}),...Object.keys(b.steps||{})])){const x=a.steps?.[k],y=b.steps?.[k];o.steps[k]=!x?y:!y?x:{...(x.t>=y.t?x:y),best:Math.max(x.best,y.best)}}
+  for(const k of new Set([...Object.keys(a.srs||{}),...Object.keys(b.srs||{})])){const x=a.srs?.[k],y=b.srs?.[k];o.srs[k]=!x?y:!y?x:x.t>=y.t?x:y}
+  const un=(p,q,f)=>[...new Map([...(p||[]),...(q||[])].map(x=>[JSON.stringify(x),x])).entries()].sort((x,y)=>f(x[1])-f(y[1])||(x[0]<y[0]?-1:1)).map(x=>x[1]);
+  o.tests=un(a.tests,b.tests,x=>x.t);o.log=un(a.log,b.log,x=>x[0]).slice(-400);return o}
+const lastT=()=>D.tests[D.tests.length-1];
+const canon=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.entries(v).sort(([a],[b])=>a<b?-1:1)):v);
+const CAN=(()=>{try{localStorage.setItem(KEY+'-t','1');localStorage.removeItem(KEY+'-t');return true}catch{return false}})();
+const LOCAL=CAN?'进度存在这台设备的这个浏览器里，下次用同一个浏览器打开就能接着学':'这个浏览器不允许保存进度，关掉就没了。请换 Edge 或 Chrome，不要用无痕窗口';
+let DL=null,ref=null,ready=false,busy=false,dirty=false,timer,sync='';
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch{}dirty=true;clearTimeout(timer);timer=setTimeout(push,1200)}
+async function push(){if(!ref||!ready||busy||!dirty)return;busy=true;dirty=false;try{await ref.set(JSON.parse(JSON.stringify(D)));note('进度已同步，换设备也能接着学')}catch{dirty=true;note('同步没成功，进度暂存在这台设备上')}busy=false;if(dirty&&ready){clearTimeout(timer);timer=setTimeout(push,8000)}}
+function note(s){sync=s;const e=$('#sync');if(e)e.textContent=s}
+async function cloud(){window.claude?.use?.('downloads')?.then(x=>DL=x,()=>{});try{const [db,user]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]);const id=await user?.id?.();if(!db||!id){note(LOCAL);return}
+  ref=db.doc('data/users/'+id+'/progress');const wait=setTimeout(()=>note('暂时连不上云端，进度先存在这台设备上'),10000);
+  ref.onSnapshot(s=>{if(s.metadata.fromCache||s.metadata.hasPendingWrites)return;clearTimeout(wait);const r=s.exists?s.data():blank(),before=canon(D);D=merge(D,r);ready=true;
+    if(canon(D)!==canon(merge(blank(),r))){save()}else note('进度已同步，换设备也能接着学');
+    if(canon(D)!==before){try{localStorage.setItem(KEY,JSON.stringify(D))}catch{}if(view==='home')render()}},()=>{clearTimeout(wait);ready=false;note('云端同步停了，进度先存在这台设备上')})
+ }catch{note(LOCAL)}}
+function tidy(o){ // 只收认识的题号和数字，文件里别的内容一律不要
+  const n=x=>Number.isFinite(+x)?+x:0,c=blank(),un=x=>Math.min(1,Math.max(0,n(x)));
+  for(const [k,x] of Object.entries(o.steps||{}))if(step(k)&&x){c.steps[k]={best:un(x.best),last:un(x.last),t:n(x.t)};if(x.k!=null)c.steps[k].k=n(x.k)%S.length}
+  for(const [k,x] of Object.entries(o.srs||{}))if(item(k)&&x)c.srs[k]=x.done?{b:n(x.b),done:1,t:n(x.t)}:{b:n(x.b),d:n(x.d),t:n(x.t)};
+  c.tests=(Array.isArray(o.tests)?o.tests:[]).map(x=>({t:n(x.t),k:n(x.k)%TEST.length,u:n(x.u),f:n(x.f)}));
+  c.log=(Array.isArray(o.log)?o.log:[]).filter(Array.isArray).map(x=>[0,1,2,3].map(i=>n(x[i])));return c}
+const say=s=>{const e=$('#mv');if(e)e.textContent=s};
+async function exportP(){const d=new Date,name=`西语进度-${d.getMonth()+1}月${d.getDate()}日.json`,data=JSON.stringify({app:'es-tiempos',data:D});
+  try{if(window.claude&&window.claude.use){if(!DL)return say('这个页面现在存不了文件，稍等几秒再点一次。');await DL.save({filename:name,data})}
+    else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+    say(`已存成“${name}”，一般在“下载”文件夹里。把它发到另一台设备，在那边点“读入进度”。`)}catch{say('没有存成，再点一次试试。')}}
+async function importP(f){try{const o=JSON.parse(await f.text());if(o.app!=='es-tiempos'||!o.data)throw 0;const x=tidy(o.data);D=merge(D,x);save();render();say(`读入了：学过 ${Object.keys(x.steps).length} 步，错题 ${Object.keys(x.srs).length} 道。已经和这台设备上的进度合并，原来的没有丢。`)}catch{say('这个文件读不了。请选“西语进度”开头、.json 结尾的那个文件。')}}
+const today=()=>{const d=new Date;return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)},GAP=[1,3,7];
+const due=()=>Object.keys(D.srs).filter(k=>!D.srs[k].done&&D.srs[k].d<=today()&&item(k));
+const waiting=()=>Object.keys(D.srs).filter(k=>!D.srs[k].done&&item(k));
+function miss(id){D.srs[id]={b:0,d:today()+GAP[0],t:Date.now()}}
+function hit(id){const b=(D.srs[id]?.b||0)+1;D.srs[id]=b>=GAP.length?{b,done:1,t:Date.now()}:{b,d:today()+GAP[b],t:Date.now()}}
+
+// ---------- 批改 ----------
+const strip=s=>s.normalize('NFD').replace(/[́̈]/g,'').normalize('NFC');
+const norm=s=>s.normalize('NFC').toLowerCase().trim().replace(/[.,;!?¡¿]/g,'').replace(/\s+/g,' ').replace(/^(yo|tú|tu|él|el|ella|usted|nosotros|nosotras|vosotros|vosotras|ellos|ellas|ustedes) /,'');
+function diagnose(raw,q){const {v,p,t}=q,free=q.m==='w',x=norm(raw),s=strip(x),me=conj(v,t),ot=conj(v,other(t)),pr=conj(v,'P'),w=me[p];
+  const who=a=>a.map((f,i)=>strip(f)===s?PER[i]:0).filter(Boolean).join('、');const T=k=>free?k:-1,X=`<b lang=es>${esc(x)}</b>`;
+  if(x===w)return{ok:1,T:T(1),F:1};
+  if(s===strip(w)){const a=pr.indexOf(x);return{ok:0,T:T(1),F:0,A:1,msg:'只差重音符号。'+(a>=0?`${X} 是现在时（${PER[a]}），意思就变了。`:'')}}
+  if(strip(ot[p])===s)return{ok:0,T:T(0),F:free?+(x===ot[p]):0,msg:free?`${X} 是${TN[other(t)]}，这里要${TN[t]}。${x===ot[p]?'变位没错，错在时态。':'另外还漏了重音符号。'}`:`${X} 是${TN[other(t)]}的形式，这里要${TN[t]}。`};
+  if(who(me))return{ok:0,T:T(1),F:0,msg:`${free?'时态对了，':''}人称不对：${X} 是 ${who(me)} 的形式，这里要 ${PER[p]}。`};
+  if(who(ot))return{ok:0,T:T(0),F:0,msg:`时态和人称都不对：${X} 是${TN[other(t)]}，${who(ot)} 的形式。`};
+  if(who(pr))return{ok:0,T:T(0),F:0,msg:`${X} 是现在时，这里说的是过去。`};
+  return{ok:0,T:-1,F:0,msg:'变位写错了，对照一下正确形式。'}}
+
+// ---------- 页面 ----------
+let view='home',Q=null,T=null,ST=null;
+const go=(v,keep)=>{view=v;if(!keep)Q=ST=null;if(location.hash.slice(1)!==v)try{history.pushState(null,'','#'+v)}catch{location.hash=v}render();scrollTo(0,0)};
+const done=id=>(D.steps[id]?.best||0)>=.8;
+const bar=()=>`<header class=bar><button data-go=home>西语时态练习</button><button data-go=review>复习${due().length?`（${due().length}）`:''}</button></header>`;
+const wrap=(h)=>bar()+`<main class=band><div class="in st">${h}</div></main>`;
+const pc=x=>Math.round(x*100)+'%';
+function nextUp(){const n=due().length;if(!D.tests.length)return['先做摸底测试','16 题，看看你乱在用法还是变位','test'];if(n)return[`复习 ${n} 道错题`,'到期的错题先过一遍，再学新的','review'];const s=STEPS.find(s=>!done(s.id));if(s)return[`${s.l.t}：${s.t}`,s.make?'先看讲解，再做题':'先看讲解，再做短文',s.id];return['再测一次，看看进步','换了一套新题，难度相同','test']}
+function rate(){const r=D.log.slice(-200),f=k=>{const a=r.filter(x=>x[k]>=0);return a.length?[a.filter(x=>x[k]).length/a.length,a.length]:null};return{T:f(1),F:f(2),A:r.filter(x=>x[3]).length}}
+function home(){const [a,b,c]=nextUp(),r=rate(),w=waiting();
+  const brs=[['选对时态',r.T,'var(--m)'],['写对变位',r.F,'var(--i)']];
+  return `<div class=tile role=presentation></div><section class="hero band"><div class=in><h1>西语时态练习</h1><p>第一版：两个过去时，按西班牙用法</p><div class=box>${scene(['phone'],'phone')}</div><div class=row style="margin-top:22px"><button class=go data-go=${c}>${a}</button><span>${b}</span></div></div></section>
+  <section class=band><div class=in><h2>学习路线</h2><p class=s>每一步先看讲解，马上做题。第一次就答对八成，算学会。</p>
+  <div class=les><h3>摸底测试</h3><ul><li><button data-go=test><span>${D.tests.length?'再测一次':'16 题，不评讲，最后一起看结果'}</span><span>${D.tests.length?`上次 ${lastT().u+lastT().f} / 16`:''}</span></button></li></ul></div>
+  ${LES.map(l=>`<div class=les><h3><span class="${l.c}">${l.t}</span> <small lang=es>${l.es}</small></h3>${l.id==='contraste'&&!(done('indefinido-5')&&done('imperfecto-3'))?'<p class=s>建议前两课都学完再来，免得两个时态搅在一起。</p>':''}<ul>${l.s.map((s,n)=>{const i=l.id+'-'+(n+1),d=D.steps[i];return `<li><button data-go=${i}><span>${s[0]}</span><span class="${done(i)?'dn':''}">${d?(done(i)?'✓ ':'')+'最好 '+pc(d.best):''}</span></button></li>`}).join('')}</ul></div>`).join('')}</div></section>
+  <section class=band style="background:var(--pane)"><div class="in two"><div class=st><h2>你主要错在哪</h2>${r.T||r.F?`<div class=bars>${brs.map(([n,x,k])=>`<div><p><span>${n}</span><b>${x?pc(x[0]):'还没练到'}</b></p><div style="background:var(--bg)"><i style="width:${x?x[0]*100:0}%;background:${k}"></i></div></div>`).join('')}</div><p class=s>按最近 200 次作答算。${r.A?`其中 ${r.A} 次只差重音符号。`:''}</p>`:'<p>做过题以后，这里会分开显示“选对时态”和“写对变位”的比例。</p>'}</div>
+  <div class=st><h2>错题</h2>${w.length?`<p>${w.length} 道在排队，今天到期 ${due().length} 道。</p><p class=s>错题隔 1 天、3 天、7 天各出现一次，连续答对三次就移出。</p><button data-go=review>去复习</button>`:'<p>还没有错题。答错的题会隔 1 天、3 天、7 天再出现。</p>'}</div></div></section>
+  ${D.tests.length>1?`<section class=band><div class="in st"><h2>摸底成绩变化</h2><div class=bars>${D.tests.slice(-6).map(t=>{const d=new Date(t.t);return `<div><p><span>${d.getMonth()+1} 月 ${d.getDate()} 日</span><span>用法 ${t.u} / 8，变位 ${t.f} / 8</span></p><div><i style="width:${(t.u+t.f)/16*100}%;background:var(--yel)"></i></div></div>`}).join('')}</div></div></section>`:''}
+  <section class=band><div class="in st"><h2>换设备接着学</h2><p>进度不会自动同步。先在这台设备存一个进度文件，微信或 U 盘带过去，再在另一台上读入。两边都学过也没关系，会自动合并。</p><div class=row><button id=exp>保存进度文件</button><button id=imp>读入进度</button><input type=file id=file accept=".json,application/json" hidden></div><p class=s id=mv role=status></p></div></section>
+  <footer class=band><p class="in s" id=sync>${sync||LOCAL}</p></footer>`}
+const tabs=s=>`<nav class=seg aria-label="${s.l.t}的步骤">${s.l.s.map((x,n)=>`<button data-go=${s.l.id}-${n+1} ${n===s.n?'aria-current=step':''}>${x[0]}</button>`).join('')}</nav>`;
+const learn=s=>wrap(`<p><span class="${s.l.c}">${s.l.t}</span></p>${tabs(s)}${LEARN[s.id]()}<div class=row><button class=go data-start=${s.id}>${s.make?'开始做题':'开始选'}</button></div>`);
+
+const gap=(q,h)=>esc(q.es).replace('_',h).replace(/\{([^}]+)\}/g,'<span class=chip>$1</span>');
+const fit=(q,f)=>q.es?.[0]==='_'?cap(f):f;
+const FORM=(lab)=>`<form class=ans id=ans><input id=inp lang=es aria-label="${lab}" autocomplete=off autocapitalize=off autocorrect=off spellcheck=false><button class=go>检查</button></form><div class=keys aria-label="带重音的字母">${[...'áéíóúñ'].map(c=>`<button type=button data-ch=${c} lang=es>${c}</button>`).join('')}</div>`;
+function body(q,a){const g=`<span class=gap lang=es>${a?fit(q,conj(q.v||'ser',q.t)[q.p||0]):'?'}</span>`;
+  if(q.m==='j')return `<p><span class="tag ${cl(q.t)}">${TN[q.t]}</span> 用在这句合适吗？</p><p class=es lang=es>${gap(q)}</p><p class=s>${q.zh}</p><div class=opts>${[[1,'用'],[0,'不用']].map(([k,n])=>`<button data-a=${k} ${a?'disabled':''} class="${a?(k===q.a?'r':a.x==k?'w':''):''}">${n}</button>`).join('')}</div>`;
+  if(q.m==='p'){const o=['I','M'];return `<p>选哪个时态？ <span class=s>动词 <b lang=es>${q.v}</b> ${ZH[q.v]}</span></p><p class=es lang=es>${gap(q,g)}</p><p class=s>${q.zh}</p><div class=opts>${o.map(k=>`<button data-a=${k} ${a?'disabled':''} class="${a?(k===q.t?'r':a.x===k?'w':''):''}"><span lang=es>${conj(q.v,k)[q.p]}</span>${TN[k]}</button>`).join('')}</div>`}
+  const head=q.m==='c'?`<p>写出 <span class="tag ${cl(q.t)}">${TN[q.t]}</span></p><p class=es lang=es><b>${PER[q.p]}</b> <span class=gap>${a?hl(q.v,q.t,q.p):'?'}</span> (${q.v})</p><p class=s>${q.v}：${ZH[q.v]}</p>`
+   :`<p>${q.m==='w'?'先判断时态，再写变位':`写出 <span class="tag ${cl(q.t)}">${TN[q.t]}</span>`}</p><p class=es lang=es>${gap(q,g+' ('+q.v+')')}</p><p class=s>${q.zh}</p>`;
+  return head+(a?`<p class=s>你写的：<b lang=es>${esc(a.x)||'（空）'}</b></p>`:FORM('填写变位'))}
+function feed(q,a){const b=a.r,t=q.m==='j'||q.m==='p';
+  return `<div class="fb ${b.ok?'good':''}" role=status><h3>${b.ok?'对':'不对'}</h3>${!b.ok&&b.msg?`<p>${b.msg}</p>`:''}${q.v?`<p class=big lang=es>${hl(q.v,q.t,q.p)} <span class="tag ${cl(q.t)}">${TN[q.t]}</span></p>`:''}${q.why?`<p>${q.why}</p>`:''}${!t&&!b.ok&&b.F===0?`<p>${conjWhy(q.v,q.t,q.p)}</p>`:''}<div class=row><button class=go id=next>继续</button><small>题号 ${q.id}</small></div></div>`}
+function quiz(){const q=item(Q.ids[Q.i]),n=Q.n,k=Math.min(Q.i,n);
+  return wrap(`<div class=row style="justify-content:space-between"><span class=s>${Q.i<n?`第 ${Q.i+1} 题，共 ${n} 题`:'刚才答错的，再来一次'}</span><button class=txt data-quit>${Q.from==='review'?'退出复习':'回到讲解'}</button></div><div class=prog><i style="width:${k/n*100}%"></i></div><div class="q st">${body(q,Q.a)}${Q.a?feed(q,Q.a):''}</div>`)}
+function answer(x){const q=item(Q.ids[Q.i]);if(Q.a)return;let r;
+  if(q.m==='j'){const ok=+x===q.a;r={ok,T:+ok,F:-1}}
+  else if(q.m==='p'){const ok=x===q.t;r={ok,T:+ok,F:-1}}
+  else{if(!x.trim())return;r=diagnose(x,q)}
+  Q.a={x,r};const first=Q.i<Q.n;
+  if(first){Q.res.push([q.id,r.ok?1:0,x,r.T]);D.log.push([Date.now(),r.T,r.F,r.A?1:0]);D.log=D.log.slice(-400);
+    if(!r.ok){miss(q.id);Q.ids.push(q.id)}else if(Q.from==='review'&&D.srs[q.id]?.d<=today())hit(q.id);save()}
+  render()}
+function finish(){if(Q.from!=='review'){const s=Q.res.filter(r=>r[1]).length/Q.n,o=D.steps[Q.from];D.steps[Q.from]={best:Math.max(s,o?.best||0),last:s,t:Date.now()};save()}Q.end=1}
+function result(){const ok=Q.res.filter(r=>r[1]).length,bad=Q.res.filter(r=>!r[1]),rv=Q.from==='review',s=step(Q.from),good=ok/Q.n>=.8,nx=STEPS[STEPS.indexOf(s)+1];
+  return wrap(`<h2>${rv?'复习完了':good?'这一步学会了':'还差一点，建议再练一次'}</h2><p class=num>${ok} / ${Q.n}</p>${bad.length?`<p>答错的 ${bad.length} 道已经放进错题，明天再出现。</p><div>${bad.map(([id,,x])=>{const q=item(id);return `<div class=wr><p class=es lang=es>${q.m==='c'?`${PER[q.p]} ${hl(q.v,q.t,q.p)}`:q.m==='j'?gap(q):gap(q,`<b class=${cl(q.t)}>${fit(q,conj(q.v,q.t)[q.p])}</b>`)}</p><p>${q.why||conjWhy(q.v,q.t,q.p)}</p>${q.m==='j'?`<p class=s>${TN[q.t]}：${q.a?'用':'不用'}</p>`:`<p class=s>你的答案：${q.m==='p'?TN[x]:esc(x)}</p>`}</div>`}).join('')}</div>`:'<p>全对。</p>'}<div class=row>${rv?'<button class=go data-go=home>回到首页</button>':good&&nx?`<button class=go data-go=${nx.id}>下一步：${nx.n?nx.t:nx.l.t}</button><button data-start=${s.id}>换一组再练</button>`:`<button class=go data-start=${s.id}>换一组再练</button><button data-go=${s.id}>回看讲解</button>`}</div>`)}
+function review(){const d=due(),w=waiting();return wrap(`<h2>错题复习</h2>${d.length?`<p>今天到期 ${d.length} 道。</p><button class=go data-rev=1>开始复习</button>`:w.length?`<p>今天没有到期的。还有 ${w.length} 道在排队，最近的 ${Math.min(...w.map(k=>D.srs[k].d))-today()} 天后出现。</p><p class=s>提前复习只当练手，不影响原来的排期。答错了会重新排到明天。</p><button data-rev=2>提前复习</button>`:'<p>还没有错题。做题时答错的会自动收进来。</p><button class=go data-go=home>去学习</button>'}`)}
+
+// ---------- 短文 ----------
+function story(){const s=S[ST.k],c=ST.chk;let ok=0;
+  const x=s.x.replace(/\{(\d+)\}/g,(_,i)=>{const [a,b]=s.b[i],v=ST.v[i];if(c){if(v===a){ok++;return `<span class=ok>${a}</span>`}return `<s>${v||'—'}</s> <b class=${cl(s.b[i][2])}>${a}</b>`}
+    const o=(+i*7+ST.k)%3%2?[a,b]:[b,a];return `<select data-b=${i} id=b${i} aria-label="第 ${+i+1} 空"><option value="">选择</option>${o.map(f=>`<option ${f===v?'selected':''}>${f}</option>`).join('')}</select>`});
+  const bad=s.b.map((b,i)=>[b,i]).filter(([b,i])=>ST.v[i]!==b[0]);
+  return wrap(`<p>两个时态对比</p><h2 lang=es>${s.t}</h2><p class=story lang=es>${x}</p>${c?`<p class=num>${ok} / ${s.b.length}</p><p>${s.zh}</p>${bad.length?`<div>${bad.map(([b])=>`<div class=wr><p class=es lang=es><b class=${cl(b[2])}>${b[0]}</b> <span class="tag ${cl(b[2])}">${TN[b[2]]}</span></p><p>${b[3]}</p></div>`).join('')}</div>`:'<p>全对。</p>'}<div class=row><button class=go data-story=${(ST.k+1)%S.length}>做另一篇</button><button data-go=home>回到首页</button></div>`:`<p class=s id=left>${left()}</p><div class=row><button class=go id=chk>检查</button><button class=txt data-quit>回到讲解</button></div>`}`)}
+const left=()=>{const n=S[ST.k].b.length-ST.v.filter(Boolean).length;return n?`还有 ${n} 个空没选`:'都选好了'};
+
+// ---------- 摸底 ----------
+function test(){
+  if(!T)return wrap(`<h2>摸底测试</h2><p>前 8 题选时态，后 8 题写变位。做题时不讲对错，最后一起看。</p><p>不会就选“不知道”，别猜，猜对了反而看不出问题。</p><button class=go id=tgo>开始</button>${D.tests.length?`<p class=s>上次：用法 ${lastT().u} / 8，变位 ${lastT().f} / 8。这次是另一套题。</p>`:''}`);
+  const S0=TEST[T.k];
+  if(T.i<16){const u=T.i<8,q=u?S0.u[T.i]:S0.f[T.i-8];
+    return wrap(`<p class=s>第 ${T.i+1} 题，共 16 题</p><div class=prog><i style="width:${T.i/16*100}%"></i></div><div class="q st">${u?`<p>选哪个时态？</p><p class=es lang=es>${q[0].replace('_','<span class=gap>?</span>')}</p><p class=s>${q[4]}</p><div class=opts>${['I','M'].map(k=>`<button data-t=${k}><span lang=es>${conj(q[1],k)[q[2]]}</span>${TN[k]}</button>`).join('')}</div>`:`<p>写出 <span class="tag ${cl(q[1])}">${TN[q[1]]}</span></p><p class=es lang=es><b>${PER[q[2]]}</b> <span class=gap>?</span> (${q[0]})</p><p class=s>${q[0]}：${ZH[q[0]]}</p>${FORM('填写变位')}`}<button class=txt data-t="">不知道</button></div>`)}
+  const R=score(),uI=8-R.u,weak=R.u<=R.f?'用法':'变位';
+  const adv=R.u===8&&R.f===8?'两样都对了。可以直接去做对比课，检验一下是不是真的稳。':R.u===R.f?'用法和变位差不多，按顺序学就行。':weak==='用法'?'主要乱在“什么时候用”。每课第一步的讲解和题目多做一遍，变位可以走快一点。':'用法感觉还可以，主要是变位没记牢。变位那几步多换几组题练。';
+  return wrap(`<h2>结果</h2><div class=two><div><p class=num>${R.u} / 8</p><p>选对时态</p></div><div><p class=num>${R.f} / 8</p><p>写对变位：简单过去时 ${R.fi} / 4，过去未完成时 ${R.f-R.fi} / 4</p></div></div><p>${adv}</p><button class=go data-go=${R.u===8&&R.f===8?'contraste-1':(STEPS.find(s=>!done(s.id))||STEPS[0]).id}>${R.u===8&&R.f===8?'去对比课':'开始学习'}</button><h3>逐题答案</h3><div>${S0.u.map((q,i)=>`<div class=wr><p class=es lang=es>${T.a[i]===q[3]?'✓':'✗'} ${q[0].replace('_',`<b class=${cl(q[3])}>${q[0][0]==='_'?cap(conj(q[1],q[3])[q[2]]):conj(q[1],q[3])[q[2]]}</b>`)}</p><p>${q[5]}</p>${T.a[i]===q[3]?'':`<p class=s>你的答案：${TN[T.a[i]]||'不知道'}</p>`}</div>`).join('')}${S0.f.map((q,i)=>{const x=T.a[i+8],ok=norm(x)===conj(q[0],q[1])[q[2]];return `<div class=wr><p class=es lang=es>${ok?'✓':'✗'} ${PER[q[2]]} ${hl(q[0],q[1],q[2])} <span class="tag ${cl(q[1])}">${TN[q[1]]}</span></p>${ok?'':`<p>${conjWhy(q[0],q[1],q[2])}</p><p class=s>你的答案：${esc(x)||'不知道'}</p>`}</div>`}).join('')}</div>`)}
+function score(){const s=TEST[T.k],u=s.u.filter((q,i)=>T.a[i]===q[3]).length,g=s.f.map((q,i)=>norm(T.a[i+8]||'')===conj(q[0],q[1])[q[2]]);return{u,f:g.filter(Boolean).length,fi:g.filter((x,i)=>x&&s.f[i][1]==='I').length}}
+function tans(x){if(!T||T.i>15)return;T.a.push(x);T.i++;if(T.i===16){const r=score();D.tests.push({t:Date.now(),k:T.k,u:r.u,f:r.f});save()}render();scrollTo(0,0)}
+
+// ---------- 渲染与事件 ----------
+function render(){const s=step(view);
+  app.innerHTML=view==='test'?test():view==='review'?(Q?(Q.end?result():quiz()):review()):s?(ST?story():Q?(Q.end?result():quiz()):learn(s)):home();
+  const n=$('#next'),i=$('#inp');if(n)n.focus({preventScroll:innerHeight>700});else if(i&&matchMedia('(pointer:fine)').matches)i.focus();
+  if(n&&n.getBoundingClientRect().bottom>innerHeight)n.scrollIntoView({block:'end'})}
+const begin=(from,ids)=>{Q={from,ids:[...ids],n:ids.length,i:0,res:[],a:null};render();scrollTo(0,0)};
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.go){if(d.go==='test'&&T?.i===16)T=null;return go(d.go)}
+  if(d.sc){const w=b.closest('.scene'),k=d.sc,o=document.createElement('div');o.innerHTML=scene(w.dataset.k.split(','),k);w.replaceWith(o.firstChild);app.querySelector(`[data-sc=${k}]`).focus();return}
+  if(d.start){const s=step(d.start);view=s.id;if(!s.make){Q=null;ST={k:(D.steps[s.id]?.k??-1)+1&&((D.steps[s.id].k+1)%S.length),v:[],chk:0};render();return scrollTo(0,0)}return begin(s.id,s.make())}
+  if(d.story!=null){ST={k:+d.story,v:[],chk:0};render();return scrollTo(0,0)}
+  if(d.rev)return begin('review',mix(d.rev==='1'?due():waiting()).slice(0,20));
+  if('quit'in d){Q=ST=null;return render()}
+  if('a'in d)return answer(d.a);
+  if('t'in d)return tans(d.t);
+  if(d.ch){const i=$('#inp'),p=i.selectionStart??i.value.length;i.setRangeText(d.ch,p,i.selectionEnd??p,'end');return i.focus()}
+  if(b.id==='exp')return exportP();
+  if(b.id==='imp')return $('#file').click();
+  if(b.id==='tgo'){T={k:D.tests.length?(lastT().k+1)%TEST.length:0,i:0,a:[]};return render()}
+  if(b.id==='next'){Q.a=null;Q.i++;if(Q.i>=Q.ids.length)finish();render();return scrollTo(0,0)}
+  if(b.id==='chk'){if(ST.v.filter(Boolean).length<S[ST.k].b.length){const m=S[ST.k].b.findIndex((_,i)=>!ST.v[i]);$('#b'+m).focus();return}
+    ST.chk=1;const s=S[ST.k],ok=s.b.filter((x,i)=>ST.v[i]===x[0]).length/s.b.length,o=D.steps[view];s.b.forEach((x,i)=>D.log.push([Date.now()+i,+(ST.v[i]===x[0]),-1,0]));D.log=D.log.slice(-400);D.steps[view]={best:Math.max(ok,o?.best||0),last:ok,k:ST.k,t:Date.now()};save();render();scrollTo(0,0)}});
+app.addEventListener('submit',e=>{e.preventDefault();const x=$('#inp').value;if(!x.trim())return $('#inp').focus();view==='test'?tans(x):answer(x)});
+app.addEventListener('change',e=>{if(e.target.id==='file'){const f=e.target.files[0];if(f)importP(f);return}const b=e.target.dataset.b;if(b!=null){ST.v[b]=e.target.value;$('#left').textContent=left()}});
+const route=()=>{const h=location.hash.slice(1),v=h==='test'||h==='review'||step(h)?h:'home';if(v!==view){view=v;Q=ST=null;render()}};
+addEventListener('hashchange',route);addEventListener('popstate',route);
+if(window.claude){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&display=swap';document.head.append(l)}
+function start(d){if(d&&d.view){view=d.view;Q=d.Q;T=d.T;ST=d.ST}else{const h=location.hash.slice(1);view=h==='test'||h==='review'||step(h)?h:'home'}render();cloud()}
+window.claude?.hot?.snapshot?.(()=>({view,Q,T,ST}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
